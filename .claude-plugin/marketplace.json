@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-job-search-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "A job search API feed from Google Jobs, with the Apify Google Jobs Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-job-search-api",
+      "source": "./apify-job-search-api",
+      "skills": "./",
+      "description": "Turn Google Jobs into a job search API. Bounded polled feeds by role and location with fresh listings, direct apply links, job_id dedupe, and a scheduling pattern for recurring runs.",
+      "keywords": ["apify", "job-search", "jobs-api", "job-feed", "google-jobs", "json", "recruiting", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
